@@ -1,0 +1,101 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: orange;
+    color: white;
+    overflow: hidden;
+}
+
+/* #title{
+    background: #7F7FD5;
+    background: -webkit-linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+    background: linear-gradient(to right, #91EAE4, #86A8E7, #7F7FD5);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+} */
+
+.container{ /* the drwaing board and tool bar will fill the whole viewport and place them next to each other by setting display flex*/
+    height: 100%;
+    display: flex;
+}
+
+#toolbar{
+    display: flex;
+    flex-direction: column; /*flex direction columnn so that way they stacked below each other  */
+    padding: 10px;
+    width: 120px;
+    background-color: green;
+}
+
+#toolbar *{ /*Makes the toolbar layout more spacious*/
+    margin-bottom: 6px; /*this applies to every element in the toolbar*/
+}
+
+#toolbar label{
+    font-size: 15px;
+    border-radius: 10px white;
+}
+
+#toolbar input{
+    width: 80%;
+}
+
+#instructions{
+    color: black;
+    /* overflow: hidden; this removes scroll wheel on the website*/
+}
+#toolbar button{
+    padding: 2px;
+    border-radius: 4px;
+    border: none;
+    background-color: rgb(128, 0, 0);
+    color: white;
+    margin-top: 10px;
+}
+
+
+
+
+
+/* margin: auto - Center block elements
+text-align: center - Center text inside elements
+float or position - Left/right alignment */
+
+/* body{
+    text-align: center;
+    justify-content: center;
+    margin: 0%;
+    background-color: orange;
+    color: white;
+    text-shadow: 5px 5px 5px black;
+}
+
+#title{
+}
+
+#instructions{
+    color: white;
+    text-shadow: 5px 5px 5px black;
+}
+#myCanvas{
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    background-color: white;
+}
+
+#clearButton{
+    margin: 3%;
+    padding: 3%;
+    background-color: rgb(128, 0, 0);
+    color: white;
+    font-size: 16px;
+}
+
+
+
+/* margin: auto - Center block elements
+text-align: center - Center text inside elements
+float or position - Left/right alignment */
